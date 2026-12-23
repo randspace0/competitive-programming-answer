@@ -1,4 +1,4 @@
-//Author: Andra Antariksa
+//Author: randspace0
 //Problem: https://www.urionlinejudge.com.br/judge/en/problems/view/2859
 def digitRoot(number):
     total = 0

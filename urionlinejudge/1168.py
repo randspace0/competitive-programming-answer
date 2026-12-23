@@ -1,4 +1,4 @@
-#Author: Andra Antariksa
+#Author: randspace0
 #Problem: https://www.urionlinejudge.com.br/judge/en/problems/view/1168
 
 led = [6, 2, 5, 5, 4, 5, 6, 3, 7, 6]
