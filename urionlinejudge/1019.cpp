@@ -1,4 +1,4 @@
-//Author: Andra Antariksa
+//Author: randspace0
 //Problem: https://www.urionlinejudge.com.br/judge/en/problems/view/1019
 #include <iostream>
 
